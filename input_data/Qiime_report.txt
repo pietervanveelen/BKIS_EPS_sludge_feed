@@ -1,0 +1,181 @@
+Trimming paired ends:qiime tools import
+
+
+
+	--type 'SampleData[PairedEndSequencesWithQuality]'
+
+	--input-path /export/jippe/jsil/programs/16S/versions/4.0_macrogen/test_macro/test1/input/raw_data/BKIS34_1.fastq.gz /export/jippe/jsil/programs/16S/versions/4.0_macrogen/test_macro/test1/input/raw_data/CGAG_20_1.fastq.gz /export/jippe/jsil/programs/16S/versions/4.0_macrogen/test_macro/test1/input/raw_data/BKIS09_1.fastq.gz /export/jippe/jsil/programs/16S/versions/4.0_macrogen/test_macro/test1/input/raw_data/CGAG_17_1.fastq.gz /export/jippe/jsil/programs/16S/versions/4.0_macrogen/test_macro/test1/input/raw_data/BKIS01_1.fastq.gz /export/jippe/jsil/programs/16S/versions/4.0_macrogen/test_macro/test1/input/raw_data/BKIS28_1.fastq.gz /export/jippe/jsil/programs/16S/versions/4.0_macrogen/test_macro/test1/input/raw_data/CGAG_23_1.fastq.gz /export/jippe/jsil/programs/16S/versions/4.0_macrogen/test_macro/test1/input/raw_data/BKIS08_1.fastq.gz /export/jippe/jsil/programs/16S/versions/4.0_macrogen/test_macro/test1/input/raw_data/CGAG_18_1.fastq.gz /export/jippe/jsil/programs/16S/versions/4.0_macrogen/test_macro/test1/input/raw_data/BKIS20_1.fastq.gz /export/jippe/jsil/programs/16S/versions/4.0_macrogen/test_macro/test1/input/raw_data/BKIS24_1.fastq.gz /export/jippe/jsil/programs/16S/versions/4.0_macrogen/test_macro/test1/input/raw_data/CGAG_21_1.fastq.gz /export/jippe/jsil/programs/16S/versions/4.0_macrogen/test_macro/test1/input/raw_data/BKIS23_1.fastq.gz /export/jippe/jsil/programs/16S/versions/4.0_macrogen/test_macro/test1/input/raw_data/BKIS03_1.fastq.gz /export/jippe/jsil/programs/16S/versions/4.0_macrogen/test_macro/test1/input/raw_data/BKIS26_1.fastq.gz /export/jippe/jsil/programs/16S/versions/4.0_macrogen/test_macro/test1/input/raw_data/BKIS05_1.fastq.gz /export/jippe/jsil/programs/16S/versions/4.0_macrogen/test_macro/test1/input/raw_data/BKIS16_1.fastq.gz /export/jippe/jsil/programs/16S/versions/4.0_macrogen/test_macro/test1/input/raw_data/BKIS06_1.fastq.gz /export/jippe/jsil/programs/16S/versions/4.0_macrogen/test_macro/test1/input/raw_data/DPOL1_1.fastq.gz /export/jippe/jsil/programs/16S/versions/4.0_macrogen/test_macro/test1/input/raw_data/BKIS29_1.fastq.gz /export/jippe/jsil/programs/16S/versions/4.0_macrogen/test_macro/test1/input/raw_data/BKIS22_1.fastq.gz /export/jippe/jsil/programs/16S/versions/4.0_macrogen/test_macro/test1/input/raw_data/BKIS25_1.fastq.gz /export/jippe/jsil/programs/16S/versions/4.0_macrogen/test_macro/test1/input/raw_data/CGAG_25_1.fastq.gz /export/jippe/jsil/programs/16S/versions/4.0_macrogen/test_macro/test1/input/raw_data/BKIS04_1.fastq.gz /export/jippe/jsil/programs/16S/versions/4.0_macrogen/test_macro/test1/input/raw_data/BKIS11_1.fastq.gz /export/jippe/jsil/programs/16S/versions/4.0_macrogen/test_macro/test1/input/raw_data/BKIS12_1.fastq.gz /export/jippe/jsil/programs/16S/versions/4.0_macrogen/test_macro/test1/input/raw_data/CGAG_14_1.fastq.gz /export/jippe/jsil/programs/16S/versions/4.0_macrogen/test_macro/test1/input/raw_data/CGAG_5_1.fastq.gz /export/jippe/jsil/programs/16S/versions/4.0_macrogen/test_macro/test1/input/raw_data/CGAG_16_1.fastq.gz /export/jippe/jsil/programs/16S/versions/4.0_macrogen/test_macro/test1/input/raw_data/BKIS02_1.fastq.gz /export/jippe/jsil/programs/16S/versions/4.0_macrogen/test_macro/test1/input/raw_data/BKIS13_1.fastq.gz /export/jippe/jsil/programs/16S/versions/4.0_macrogen/test_macro/test1/input/raw_data/CGAG_10_1.fastq.gz /export/jippe/jsil/programs/16S/versions/4.0_macrogen/test_macro/test1/input/raw_data/BKIS33_1.fastq.gz /export/jippe/jsil/programs/16S/versions/4.0_macrogen/test_macro/test1/input/raw_data/BKIS31_1.fastq.gz /export/jippe/jsil/programs/16S/versions/4.0_macrogen/test_macro/test1/input/raw_data/CGAG_12_1.fastq.gz /export/jippe/jsil/programs/16S/versions/4.0_macrogen/test_macro/test1/input/raw_data/BKIS19_1.fastq.gz /export/jippe/jsil/programs/16S/versions/4.0_macrogen/test_macro/test1/input/raw_data/CGAG_6_1.fastq.gz /export/jippe/jsil/programs/16S/versions/4.0_macrogen/test_macro/test1/input/raw_data/BKIS32_1.fastq.gz /export/jippe/jsil/programs/16S/versions/4.0_macrogen/test_macro/test1/input/raw_data/CGAG_15_1.fastq.gz /export/jippe/jsil/programs/16S/versions/4.0_macrogen/test_macro/test1/input/raw_data/BKIS30_1.fastq.gz /export/jippe/jsil/programs/16S/versions/4.0_macrogen/test_macro/test1/input/raw_data/CGAG_24_1.fastq.gz /export/jippe/jsil/programs/16S/versions/4.0_macrogen/test_macro/test1/input/raw_data/CGAG_11_1.fastq.gz /export/jippe/jsil/programs/16S/versions/4.0_macrogen/test_macro/test1/input/raw_data/BKIS14_1.fastq.gz /export/jippe/jsil/programs/16S/versions/4.0_macrogen/test_macro/test1/input/raw_data/CGAG_19_1.fastq.gz /export/jippe/jsil/programs/16S/versions/4.0_macrogen/test_macro/test1/input/raw_data/BKIS27_1.fastq.gz /export/jippe/jsil/programs/16S/versions/4.0_macrogen/test_macro/test1/input/raw_data/BKIS15_1.fastq.gz /export/jippe/jsil/programs/16S/versions/4.0_macrogen/test_macro/test1/input/raw_data/BKIS10_1.fastq.gz /export/jippe/jsil/programs/16S/versions/4.0_macrogen/test_macro/test1/input/raw_data/CGAG_9_1.fastq.gz /export/jippe/jsil/programs/16S/versions/4.0_macrogen/test_macro/test1/input/raw_data/CGAG_8_1.fastq.gz /export/jippe/jsil/programs/16S/versions/4.0_macrogen/test_macro/test1/input/raw_data/BKIS07_1.fastq.gz /export/jippe/jsil/programs/16S/versions/4.0_macrogen/test_macro/test1/input/raw_data/CGAG_3_1.fastq.gz /export/jippe/jsil/programs/16S/versions/4.0_macrogen/test_macro/test1/input/raw_data/CGAG_1_1.fastq.gz /export/jippe/jsil/programs/16S/versions/4.0_macrogen/test_macro/test1/input/raw_data/BKIS21_1.fastq.gz /export/jippe/jsil/programs/16S/versions/4.0_macrogen/test_macro/test1/input/raw_data/CGAG_4_1.fastq.gz /export/jippe/jsil/programs/16S/versions/4.0_macrogen/test_macro/test1/input/raw_data/CGAG_22_1.fastq.gz /export/jippe/jsil/programs/16S/versions/4.0_macrogen/test_macro/test1/input/raw_data/BKIS17_1.fastq.gz /export/jippe/jsil/programs/16S/versions/4.0_macrogen/test_macro/test1/input/raw_data/BKIS18_1.fastq.gz /export/jippe/jsil/programs/16S/versions/4.0_macrogen/test_macro/test1/input/raw_data/CGAG_2_1.fastq.gz /export/jippe/jsil/programs/16S/versions/4.0_macrogen/test_macro/test1/input/raw_data/CGAG_13_1.fastq.gz /export/jippe/jsil/programs/16S/versions/4.0_macrogen/test_macro/test1/input/raw_data/CGAG_7_1.fastq.gz /export/jippe/jsil/programs/16S/versions/4.0_macrogen/test_macro/test1/input/raw_data/BKIS34_2.fastq.gz /export/jippe/jsil/programs/16S/versions/4.0_macrogen/test_macro/test1/input/raw_data/CGAG_20_2.fastq.gz /export/jippe/jsil/programs/16S/versions/4.0_macrogen/test_macro/test1/input/raw_data/BKIS09_2.fastq.gz /export/jippe/jsil/programs/16S/versions/4.0_macrogen/test_macro/test1/input/raw_data/CGAG_17_2.fastq.gz /export/jippe/jsil/programs/16S/versions/4.0_macrogen/test_macro/test1/input/raw_data/BKIS01_2.fastq.gz /export/jippe/jsil/programs/16S/versions/4.0_macrogen/test_macro/test1/input/raw_data/BKIS28_2.fastq.gz /export/jippe/jsil/programs/16S/versions/4.0_macrogen/test_macro/test1/input/raw_data/CGAG_23_2.fastq.gz /export/jippe/jsil/programs/16S/versions/4.0_macrogen/test_macro/test1/input/raw_data/BKIS08_2.fastq.gz /export/jippe/jsil/programs/16S/versions/4.0_macrogen/test_macro/test1/input/raw_data/CGAG_18_2.fastq.gz /export/jippe/jsil/programs/16S/versions/4.0_macrogen/test_macro/test1/input/raw_data/BKIS20_2.fastq.gz /export/jippe/jsil/programs/16S/versions/4.0_macrogen/test_macro/test1/input/raw_data/BKIS24_2.fastq.gz /export/jippe/jsil/programs/16S/versions/4.0_macrogen/test_macro/test1/input/raw_data/CGAG_21_2.fastq.gz /export/jippe/jsil/programs/16S/versions/4.0_macrogen/test_macro/test1/input/raw_data/BKIS23_2.fastq.gz /export/jippe/jsil/programs/16S/versions/4.0_macrogen/test_macro/test1/input/raw_data/BKIS03_2.fastq.gz /export/jippe/jsil/programs/16S/versions/4.0_macrogen/test_macro/test1/input/raw_data/BKIS26_2.fastq.gz /export/jippe/jsil/programs/16S/versions/4.0_macrogen/test_macro/test1/input/raw_data/BKIS05_2.fastq.gz /export/jippe/jsil/programs/16S/versions/4.0_macrogen/test_macro/test1/input/raw_data/BKIS16_2.fastq.gz /export/jippe/jsil/programs/16S/versions/4.0_macrogen/test_macro/test1/input/raw_data/BKIS06_2.fastq.gz /export/jippe/jsil/programs/16S/versions/4.0_macrogen/test_macro/test1/input/raw_data/DPOL1_2.fastq.gz /export/jippe/jsil/programs/16S/versions/4.0_macrogen/test_macro/test1/input/raw_data/BKIS29_2.fastq.gz /export/jippe/jsil/programs/16S/versions/4.0_macrogen/test_macro/test1/input/raw_data/BKIS22_2.fastq.gz /export/jippe/jsil/programs/16S/versions/4.0_macrogen/test_macro/test1/input/raw_data/BKIS25_2.fastq.gz /export/jippe/jsil/programs/16S/versions/4.0_macrogen/test_macro/test1/input/raw_data/CGAG_25_2.fastq.gz /export/jippe/jsil/programs/16S/versions/4.0_macrogen/test_macro/test1/input/raw_data/BKIS04_2.fastq.gz /export/jippe/jsil/programs/16S/versions/4.0_macrogen/test_macro/test1/input/raw_data/BKIS11_2.fastq.gz /export/jippe/jsil/programs/16S/versions/4.0_macrogen/test_macro/test1/input/raw_data/BKIS12_2.fastq.gz /export/jippe/jsil/programs/16S/versions/4.0_macrogen/test_macro/test1/input/raw_data/CGAG_14_2.fastq.gz /export/jippe/jsil/programs/16S/versions/4.0_macrogen/test_macro/test1/input/raw_data/CGAG_5_2.fastq.gz /export/jippe/jsil/programs/16S/versions/4.0_macrogen/test_macro/test1/input/raw_data/CGAG_16_2.fastq.gz /export/jippe/jsil/programs/16S/versions/4.0_macrogen/test_macro/test1/input/raw_data/BKIS02_2.fastq.gz /export/jippe/jsil/programs/16S/versions/4.0_macrogen/test_macro/test1/input/raw_data/BKIS13_2.fastq.gz /export/jippe/jsil/programs/16S/versions/4.0_macrogen/test_macro/test1/input/raw_data/CGAG_10_2.fastq.gz /export/jippe/jsil/programs/16S/versions/4.0_macrogen/test_macro/test1/input/raw_data/BKIS33_2.fastq.gz /export/jippe/jsil/programs/16S/versions/4.0_macrogen/test_macro/test1/input/raw_data/BKIS31_2.fastq.gz /export/jippe/jsil/programs/16S/versions/4.0_macrogen/test_macro/test1/input/raw_data/CGAG_12_2.fastq.gz /export/jippe/jsil/programs/16S/versions/4.0_macrogen/test_macro/test1/input/raw_data/BKIS19_2.fastq.gz /export/jippe/jsil/programs/16S/versions/4.0_macrogen/test_macro/test1/input/raw_data/CGAG_6_2.fastq.gz /export/jippe/jsil/programs/16S/versions/4.0_macrogen/test_macro/test1/input/raw_data/BKIS32_2.fastq.gz /export/jippe/jsil/programs/16S/versions/4.0_macrogen/test_macro/test1/input/raw_data/CGAG_15_2.fastq.gz /export/jippe/jsil/programs/16S/versions/4.0_macrogen/test_macro/test1/input/raw_data/BKIS30_2.fastq.gz /export/jippe/jsil/programs/16S/versions/4.0_macrogen/test_macro/test1/input/raw_data/CGAG_24_2.fastq.gz /export/jippe/jsil/programs/16S/versions/4.0_macrogen/test_macro/test1/input/raw_data/CGAG_11_2.fastq.gz /export/jippe/jsil/programs/16S/versions/4.0_macrogen/test_macro/test1/input/raw_data/BKIS14_2.fastq.gz /export/jippe/jsil/programs/16S/versions/4.0_macrogen/test_macro/test1/input/raw_data/CGAG_19_2.fastq.gz /export/jippe/jsil/programs/16S/versions/4.0_macrogen/test_macro/test1/input/raw_data/BKIS27_2.fastq.gz /export/jippe/jsil/programs/16S/versions/4.0_macrogen/test_macro/test1/input/raw_data/BKIS15_2.fastq.gz /export/jippe/jsil/programs/16S/versions/4.0_macrogen/test_macro/test1/input/raw_data/BKIS10_2.fastq.gz /export/jippe/jsil/programs/16S/versions/4.0_macrogen/test_macro/test1/input/raw_data/CGAG_9_2.fastq.gz /export/jippe/jsil/programs/16S/versions/4.0_macrogen/test_macro/test1/input/raw_data/CGAG_8_2.fastq.gz /export/jippe/jsil/programs/16S/versions/4.0_macrogen/test_macro/test1/input/raw_data/BKIS07_2.fastq.gz /export/jippe/jsil/programs/16S/versions/4.0_macrogen/test_macro/test1/input/raw_data/CGAG_3_2.fastq.gz /export/jippe/jsil/programs/16S/versions/4.0_macrogen/test_macro/test1/input/raw_data/CGAG_1_2.fastq.gz /export/jippe/jsil/programs/16S/versions/4.0_macrogen/test_macro/test1/input/raw_data/BKIS21_2.fastq.gz /export/jippe/jsil/programs/16S/versions/4.0_macrogen/test_macro/test1/input/raw_data/CGAG_4_2.fastq.gz /export/jippe/jsil/programs/16S/versions/4.0_macrogen/test_macro/test1/input/raw_data/CGAG_22_2.fastq.gz /export/jippe/jsil/programs/16S/versions/4.0_macrogen/test_macro/test1/input/raw_data/BKIS17_2.fastq.gz /export/jippe/jsil/programs/16S/versions/4.0_macrogen/test_macro/test1/input/raw_data/BKIS18_2.fastq.gz /export/jippe/jsil/programs/16S/versions/4.0_macrogen/test_macro/test1/input/raw_data/CGAG_2_2.fastq.gz /export/jippe/jsil/programs/16S/versions/4.0_macrogen/test_macro/test1/input/raw_data/CGAG_13_2.fastq.gz /export/jippe/jsil/programs/16S/versions/4.0_macrogen/test_macro/test1/input/raw_data/CGAG_7_2.fastq.gz /export/jippe/jsil/programs/16S/versions/4.0_macrogen/test_macro/test1/input/pe-64-manifest
+	--output-path /export/jippe/jsil/programs/16S/versions/4.0_macrogen/test_macro/test1/output/Artifacts_qza/macrogen_BKIS_03_10_2025_demux.qza
+	--input-format PairedEndFastqManifestPhred33V2
+
+Trimming paired ends:
+qiime cutadapt trim-paired
+
+	--i-demultiplexed-sequences /export/jippe/jsil/programs/16S/versions/4.0_macrogen/test_macro/test1/output/Artifacts_qza/macrogen_BKIS_03_10_2025_demux.qza
+
+	--p-front-f GTGYCAGCMGCCGCGGTAA
+
+	--p-front-r CCGYCAATTYMTTTRAGTTT
+
+	--p-discard-untrimmed
+
+	--o-trimmed-sequences /export/jippe/jsil/programs/16S/versions/4.0_macrogen/test_macro/test1/output/Artifacts_qza/macrogen_BKIS_03_10_2025_trimmed_demux_seqs.qza
+
+	--p-cores 16
+
+Trimmed demux summary:
+qiime demux summarize
+
+	--i-data /export/jippe/jsil/programs/16S/versions/4.0_macrogen/test_macro/test1/output/Artifacts_qza/macrogen_BKIS_03_10_2025_trimmed_demux_seqs.qza
+
+	--o-visualization /export/jippe/jsil/programs/16S/versions/4.0_macrogen/test_macro/test1/output/Visualization_qzv/macrogen_BKIS_03_10_2025_trimmed_demux_seqs.qzv
+
+Denoising paired end:
+qiime dada2 denoise-paired
+
+	--i-demultiplexed-seqs /export/jippe/jsil/programs/16S/versions/4.0_macrogen/test_macro/test1/output/Artifacts_qza/macrogen_BKIS_03_10_2025_trimmed_demux_seqs.qza
+
+	--p-trim-left-f 5
+
+	--p-trim-left-r 5
+
+	--p-trunc-len-f 280
+
+	--p-trunc-len-r 280
+
+	--o-table
+/export/jippe/jsil/programs/16S/versions/4.0_macrogen/test_macro/test1/output/Artifacts_qza/macrogen_BKIS_03_10_2025_table.qza
+
+	--o-representative-sequences /export/jippe/jsil/programs/16S/versions/4.0_macrogen/test_macro/test1/output/Artifacts_qza/macrogen_BKIS_03_10_2025_representative_sequences.qza
+
+	--o-denoising-stats /export/jippe/jsil/programs/16S/versions/4.0_macrogen/test_macro/test1/output/Artifacts_qza/macrogen_BKIS_03_10_2025_denoising_stats.qza
+
+	--p-n-threads 16
+
+Multiple sequence alignment met Mafft:
+qiime alignment mafft
+
+	--i-sequences /export/jippe/jsil/programs/16S/versions/4.0_macrogen/test_macro/test1/output/Artifacts_qza/macrogen_BKIS_03_10_2025_representative_sequences.qza
+
+	--o-alignment /export/jippe/jsil/programs/16S/versions/4.0_macrogen/test_macro/test1/output/Artifacts_qza/macrogen_BKIS_03_10_2025_aligned-rep-seqs.qza
+
+	--p-n-threads 16
+
+Exporting table:
+qiime tools export
+
+	--input-path /export/jippe/jsil/programs/16S/versions/4.0_macrogen/test_macro/test1/output/Artifacts_qza/macrogen_BKIS_03_10_2025_table.qza
+
+	--output-path /export/jippe/jsil/programs/16S/versions/4.0_macrogen/test_macro/test1/output/export/
+
+Visualizing table:
+qiime feature-table summarize
+
+	--i-table /export/jippe/jsil/programs/16S/versions/4.0_macrogen/test_macro/test1/output/Artifacts_qza/macrogen_BKIS_03_10_2025_table.qza
+
+	--m-sample-metadata-file /export/jippe/jsil/programs/16S/versions/4.0_macrogen/test_macro/test1/input/macrogen_BKIS_03_10_2025@metadata.txt
+
+	--o-visualization /export/jippe/jsil/programs/16S/versions/4.0_macrogen/test_macro/test1/output/Visualization_qzv/macrogen_BKIS_03_10_2025_table.qzv
+
+Classify reads:
+qiime feature-classifier classify-sklearn
+
+	--i-classifier /export/databases/Silva/138.1/Qiime/2022.11/silva-138-99-nb-classifier_515f_926R.qza
+
+	--i-reads /export/jippe/jsil/programs/16S/versions/4.0_macrogen/test_macro/test1/output/Artifacts_qza/macrogen_BKIS_03_10_2025_representative_sequences.qza
+
+	--o-classification /export/jippe/jsil/programs/16S/versions/4.0_macrogen/test_macro/test1/output/Artifacts_qza/macrogen_BKIS_03_10_2025_silva-138-99-nb-classifier_515f_926R.qza
+
+	--p-n-jobs 8
+
+	--p-reads-per-batch 200
+
+Visualizing denoising stats:
+qiime metadata tabulate
+
+	--m-input-file /export/jippe/jsil/programs/16S/versions/4.0_macrogen/test_macro/test1/output/Artifacts_qza/macrogen_BKIS_03_10_2025_denoising_stats.qza
+
+	--o-visualization /export/jippe/jsil/programs/16S/versions/4.0_macrogen/test_macro/test1/output/Visualization_qzv/macrogen_BKIS_03_10_2025_denoising_stats.qzv
+
+Exporting respresentative sequences:
+qiime tools export
+
+	--input-path /export/jippe/jsil/programs/16S/versions/4.0_macrogen/test_macro/test1/output/Artifacts_qza/macrogen_BKIS_03_10_2025_representative_sequences.qza
+
+	--output-path /export/jippe/jsil/programs/16S/versions/4.0_macrogen/test_macro/test1/output/export/
+
+Visualizing representative sequences:
+qiime feature-table tabulate-seqs
+
+	--i-data /export/jippe/jsil/programs/16S/versions/4.0_macrogen/test_macro/test1/output/Artifacts_qza/macrogen_BKIS_03_10_2025_representative_sequences.qza
+
+	--o-visualization /export/jippe/jsil/programs/16S/versions/4.0_macrogen/test_macro/test1/output/Visualization_qzv/macrogen_BKIS_03_10_2025_representative_sequences.qzv
+
+qiime taxa barplot
+
+	--i-table /export/jippe/jsil/programs/16S/versions/4.0_macrogen/test_macro/test1/output/Artifacts_qza/macrogen_BKIS_03_10_2025_table.qza
+
+	--i-taxonomy /export/jippe/jsil/programs/16S/versions/4.0_macrogen/test_macro/test1/output/Artifacts_qza/macrogen_BKIS_03_10_2025_silva-138-99-nb-classifier_515f_926R.qza
+
+
+	--m-metadata-file /export/jippe/jsil/programs/16S/versions/4.0_macrogen/test_macro/test1/input/macrogen_BKIS_03_10_2025@metadata.txt
+
+	--o-visualization /export/jippe/jsil/programs/16S/versions/4.0_macrogen/test_macro/test1/output/Visualization_qzv/macrogen_BKIS_03_10_2025_taxonomy_barplot.qzv
+
+Exporting classifications: qiime tools export
+
+	--input-path /export/jippe/jsil/programs/16S/versions/4.0_macrogen/test_macro/test1/output/Artifacts_qza/macrogen_BKIS_03_10_2025_silva-138-99-nb-classifier_515f_926R.qza
+
+	--output-path /export/jippe/jsil/programs/16S/versions/4.0_macrogen/test_macro/test1/output/export/
+
+Visualize classification:
+qiime metadata tabulate
+
+	--m-input-file /export/jippe/jsil/programs/16S/versions/4.0_macrogen/test_macro/test1/output/Artifacts_qza/macrogen_BKIS_03_10_2025_silva-138-99-nb-classifier_515f_926R.qza
+
+	--o-visualization /export/jippe/jsil/programs/16S/versions/4.0_macrogen/test_macro/test1/output/Visualization_qzv/macrogen_BKIS_03_10_2025_silva-138-99-nb-classifier_515f_926R.qzv
+
+Masking MSA:
+qiime alignment mask
+
+	--i-alignment /export/jippe/jsil/programs/16S/versions/4.0_macrogen/test_macro/test1/output/Artifacts_qza/macrogen_BKIS_03_10_2025_aligned-rep-seqs.qza
+
+	--o-masked-alignment /export/jippe/jsil/programs/16S/versions/4.0_macrogen/test_macro/test1/output/Artifacts_qza/macrogen_BKIS_03_10_2025_masked_aligned-rep-seqs.qza
+
+Making phylogenetic tree:
+qiime phylogeny fasttree
+
+	--i-alignment /export/jippe/jsil/programs/16S/versions/4.0_macrogen/test_macro/test1/output/Artifacts_qza/macrogen_BKIS_03_10_2025_masked_aligned-rep-seqs.qza
+
+	--o-tree /export/jippe/jsil/programs/16S/versions/4.0_macrogen/test_macro/test1/output/Artifacts_qza/macrogen_BKIS_03_10_2025_unrooted-tree.qza
+
+	--p-n-threads 16
+
+Determining midpoint:
+
+qiime phylogeny midpoint-root
+
+	--i-tree /export/jippe/jsil/programs/16S/versions/4.0_macrogen/test_macro/test1/output/Artifacts_qza/macrogen_BKIS_03_10_2025_unrooted-tree.qza
+
+	--o-rooted-tree /export/jippe/jsil/programs/16S/versions/4.0_macrogen/test_macro/test1/output/Artifacts_qza/macrogen_BKIS_03_10_2025_rooted-tree.qza
+
+Exporting rooted tree:
+qiime tools export
+
+	--input-path /export/jippe/jsil/programs/16S/versions/4.0_macrogen/test_macro/test1/output/Artifacts_qza/macrogen_BKIS_03_10_2025_rooted-tree.qza
+
+	--output-path /export/jippe/jsil/programs/16S/versions/4.0_macrogen/test_macro/test1/output/export/
+
+Retrieving_alpha_rarefaction:
+qiime diversity alpha-rarefaction
+
+	--i-table /export/jippe/jsil/programs/16S/versions/4.0_macrogen/test_macro/test1/output/Artifacts_qza/macrogen_BKIS_03_10_2025_table.qza
+
+	--i-phylogeny /export/jippe/jsil/programs/16S/versions/4.0_macrogen/test_macro/test1/output/Artifacts_qza/macrogen_BKIS_03_10_2025_rooted-tree.qza
+
+	--p-max-depth 60000
+
+	--m-metadata-file /export/jippe/jsil/programs/16S/versions/4.0_macrogen/test_macro/test1/input/macrogen_BKIS_03_10_2025@metadata.txt
+
+	--o-visualization /export/jippe/jsil/programs/16S/versions/4.0_macrogen/test_macro/test1/output/Visualization_qzv/macrogen_BKIS_03_10_2025_alpha-rarefaction.qzv
+

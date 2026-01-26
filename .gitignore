@@ -2,6 +2,16 @@
 .Rhistory
 .Rapp.history
 
+/manuscript/
+
+# large files
+/figures/*.tiff
+/figures/*.jpg
+/figures/*.png
+*.zip
+
+/output_data/*DPOL*
+
 # Session Data files
 .RData
 .RDataTmp
