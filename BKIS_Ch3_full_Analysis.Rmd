@@ -26,8 +26,8 @@ library(magrittr)
 library(devtools)
 library(qiime2R)
 library(here)
-library(breakaway)
-library(DivNet)
+#library(breakaway)
+#library(DivNet)
 library(openxlsx)
 library(ape)
 library(vegan)
@@ -41,11 +41,12 @@ library(decontam)
 library(ampvis2)
 library(glue)
 library(lubridate)
-library(DECIPHER)
-library(ensembleTax)
-library(mEQO)
+#library(DECIPHER)
+#library(ensembleTax)
+#library(mEQO)
 library(ggh4x)
 library(ggrepel)
+library(svglite)
 
 ```
 
@@ -202,23 +203,23 @@ physeq_proj2_clean
 
 psdata_tax_filtered_proj1_clean =
 physeq_proj1_clean %>% 
-  subset_taxa(.,grepl("Bacteria", Kingdom)) %>% # 38 ASVs lost because of other Kingdom than Bacteria
+  subset_taxa(.,grepl("Bacteria", Kingdom)) %>% # 26 ASVs lost because of other Kingdom than Bacteria
   subset_taxa(., Kingdom != "Unassigned") %>% # 0 ASVs lost
   subset_taxa(., !is.na(Phylum)) %>% # 0 ASVs lost 
-  subset_taxa(., Phylum != "Phylum of Bacteria") %>% # 93 ASVs lost
-  subset_taxa(., Family != "Mitochondria") %>% # 65 ASVs lost
+  subset_taxa(., Phylum != "Phylum of Bacteria") %>% # 0 ASVs lost
+  subset_taxa(., Family != "Mitochondria") %>% # 49 ASVs lost
   subset_taxa(., Class != "Chloroplast") %>% # 0 ASVs lost
-  subset_taxa(., Order != "Chloroplast") # 9 ASVs lost
+  subset_taxa(., Order != "Chloroplast") # 5 ASVs lost
 
 psdata_tax_filtered_proj2_clean =
 physeq_proj2_clean %>% 
-  subset_taxa(.,grepl("Bacteria", Kingdom)) %>% # 38 ASVs lost because of other Kingdom than Bacteria
+  subset_taxa(.,grepl("Bacteria", Kingdom)) %>% # 106 ASVs lost because of other Kingdom than Bacteria
   subset_taxa(., Kingdom != "Unassigned") %>% # 0 ASVs lost
   subset_taxa(., !is.na(Phylum)) %>% # 0 ASVs lost 
-  subset_taxa(., Phylum != "Phylum of Bacteria") %>% # 93 ASVs lost
-  subset_taxa(., Family != "Mitochondria") %>% # 65 ASVs lost
+  subset_taxa(., Phylum != "Phylum of Bacteria") %>% # 0 ASVs lost
+  subset_taxa(., Family != "Mitochondria") %>% # 17 ASVs lost
   subset_taxa(., Class != "Chloroplast") %>% # 0 ASVs lost
-  subset_taxa(., Order != "Chloroplast") # 9 ASVs lost
+  subset_taxa(., Order != "Chloroplast") # 13 ASVs lost
 
 
 ```
@@ -274,8 +275,14 @@ source("scripts/scripts/amp_rarecurve.r")
 amp_rarecurve(physeq_merged, color = "Experiment", legend.position = "bottomright")
 
 # save plot
-pdf(glue("figures/{proj}_rarefaction_curves.pdf"), useDingbats = F, width = 6, height = 4)
-amp_rarecurve(physeq_merged, legend.position = "bottomright")
+jpeg(
+  glue("figures/{proj}_rarefaction_curves.jpg"),
+  width = 6,
+  height = 4,
+  units = "in",
+  res = 300
+)
+amp_rarecurve(physeq_merged, legend.position = "bottomright", color = "Experiment")
 dev.off()
 
 ```
@@ -972,16 +979,17 @@ plot_PCoA_BC_Exp1 <-
                   ordination = PCoA_BC_Exp1, 
                   type = "samples", 
                   axes = c(1,2), 
-                  #shape = "SRT",
+                  shape = "SRT",
                   color = "sludge_type") + 
   ggrepel::geom_text_repel(aes(label = SampleID), size = 2) +
   scale_color_manual(values = c(brewer.pal(6, "Paired"))) + 
   geom_point(size=2) +
-  ggtitle("Bray Curtis\n(presence and abundance)") 
+  ggtitle("Exp 1") 
   
 plot_PCoA_BC_Exp1
 
 ggsave(plot = plot_PCoA_BC_Exp1, filename = glue("figures/{proj}_Exp1_plot_PCoA_BC.pdf"), width = 7, height = 5)
+ggsave(plot = plot_PCoA_BC_Exp1, filename = glue("figures/{proj}_Exp1_plot_PCoA_BC.jpg"), width = 7, height = 5)
 ggsave(plot = plot_PCoA_BC_Exp1, filename = glue("figures/{proj}_Exp1_plot_PCoA_BC.svg"), width = 7, height = 5)
 
 
@@ -1003,14 +1011,15 @@ plot_PCoA_BC_Exp2 <-
                   axes = c(1,2), 
                   #shape = "SRT",
                   color = "sludge_type") + 
-  ggrepel::geom_text_repel(aes(label = SampleID), size = 2) +
+  ggrepel::geom_text_repel(aes(label = SampleID), size = 3) +
   scale_color_manual(values = c(brewer.pal(6, "Paired"))) + 
   geom_point(size=2) +
-  ggtitle("Bray Curtis\n(presence and abundance)") 
+  ggtitle("Exp 2") 
   
 plot_PCoA_BC_Exp2
 
 ggsave(plot = plot_PCoA_BC_Exp2, filename = glue("figures/{proj}_Exp2_plot_PCoA_BC.pdf"), width = 7, height = 5)
+ggsave(plot = plot_PCoA_BC_Exp2, filename = glue("figures/{proj}_Exp2_plot_PCoA_BC.jpg"), width = 7, height = 5)
 ggsave(plot = plot_PCoA_BC_Exp2, filename = glue("figures/{proj}_Exp2_plot_PCoA_BC.svg"), width = 7, height = 5)
 
 
@@ -1036,7 +1045,7 @@ plot_PCoA_BC_Exp3 <-
   ggrepel::geom_text_repel(aes(label = SampleID), size = 2) +
   scale_color_manual(values = c(brewer.pal(6, "Set2"))) + 
   geom_point(size=2) +
-  ggtitle("Bray Curtis\n(presence and abundance)") 
+  ggtitle("Exp 3") 
   
 plot_PCoA_BC_Exp3
 
@@ -1065,12 +1074,23 @@ plot_PCoA_BC_Exp4 <-
   ggrepel::geom_text_repel(aes(label = SampleID), size = 2) +
   scale_fill_manual(values = c(brewer.pal(10, "Reds"))) + 
   geom_point(aes(fill = Day),size=2, shape = 21, color = "grey80") +
-  ggtitle("Bray Curtis\n(presence and abundance)") 
+  ggtitle("Exp 4") 
   
 plot_PCoA_BC_Exp4
 
+
 ggsave(plot = plot_PCoA_BC_Exp4, filename = glue("figures/{proj}_Exp4_plot_PCoA_BC.pdf"), width = 7, height = 5)
+ggsave(plot = plot_PCoA_BC_Exp4, filename = glue("figures/{proj}_Exp4_plot_PCoA_BC.jpg"), width = 7, height = 5)
 ggsave(plot = plot_PCoA_BC_Exp4, filename = glue("figures/{proj}_Exp4_plot_PCoA_BC.svg"), width = 7, height = 5)
+
+# combiplot
+
+fig_SI_pcoa <- cowplot::plot_grid(plot_PCoA_BC_Exp1, plot_PCoA_BC_Exp2, plot_PCoA_BC_Exp3, plot_PCoA_BC_Exp4,
+                                           labels = c("A", "B", "C", "D"))
+
+ggsave(plot = fig_SI_pcoa, filename = glue("figures/{proj}_combi_plot_PCoA_BC.pdf"), width = 10, height = 8)
+ggsave(plot = fig_SI_pcoa, filename = glue("figures/{proj}_combi_plot_PCoA_BC.jpg"), device = "jpeg",
+       width = 10, height = 8)
 
 
 ```
