@@ -1,7 +1,7 @@
-### Data analysis repository associated with PhD research of Berke Kisaoglan
+### Data analysis repository associated with Wetsus/WUR PhD research of Berke Kisaoglan
 
 This repository documents the microbial community analysis associated with Chapter 4 of the following PhD thesis.<br>
 <br>
-Kisaoglan, B., Chang, K., Gagliano, C., Rijnaarts, H. H. M., & Sudmalis, D. (2025). Production of EPS-flocculants from glycerol-rich synthetic wastewater: The influence of inoculum and process parameters. Journal of Environmental Chemical Engineering, 13(6), Article 120070. DOI (TBA)
+Kisaoglan, B., Biopolymer Recovery from Wastewater: Steering Mixed Microbial Cultures toward production of functional bioflocculants. Wageningen University and Research. DOI (TBA)
 
 This chapter is titled **Microbial community drivers of EPS overproduction of glycerol or VFA-rich wastewater under nitrogen limitation across different reactor configurations**.<br>
